@@ -41,6 +41,9 @@ form.addEventListener("submit", function (event) {
     message.textContent =
         "Signup successful!";
 
+
+        
+
     message.style.color = "lightgreen";
 
 });
